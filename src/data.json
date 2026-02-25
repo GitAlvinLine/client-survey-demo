@@ -1,0 +1,130 @@
+{
+  "projects": [
+    { "id": "PRJ-01", "name": "Soft Drink Taste Test", "client": "FizzCo", "topic": "Beverages", "date": "2024-01-15", "incentive": 75 },
+    { "id": "PRJ-02", "name": "EV Driving Habits", "client": "VoltMotors", "topic": "Automotive", "date": "2024-02-10", "incentive": 150 },
+    { "id": "PRJ-03", "name": "Pet Nutrition Study", "client": "BarkBox", "topic": "Pets", "date": "2024-03-05", "incentive": 100 },
+    { "id": "PRJ-04", "name": "Home Security Tech", "client": "SafeHome", "topic": "Technology", "date": "2023-11-20", "incentive": 200 }
+  ],
+  "participants": [
+    {
+      "id": "P-001", "name": "Carlos Rodriguez", "email": "c.rod@example.com", "phone": "512-555-0101",
+      "age": 28, "gender": "Male", "ethnicity": "Hispanic", "city": "Austin", "state": "TX", "salary": 85000,
+      "carBrand": "Tesla", "hasPets": true, "nicotineUser": false, "isSpanishSpeaker": true,
+      "isFrequentNoShow": false, "notes": ["Great communicator", "Early for first session"], "pastStudies": ["PRJ-02"]
+    },
+    {
+      "id": "P-002", "name": "Sarah Jenkins", "email": "sjenkins@example.com", "phone": "512-555-0102",
+      "age": 34, "gender": "Female", "ethnicity": "Caucasian", "city": "Round Rock", "state": "TX", "salary": 62000,
+      "carBrand": "Toyota", "hasPets": true, "nicotineUser": true, "isSpanishSpeaker": false,
+      "isFrequentNoShow": true, "notes": ["Missed the Feb 10th session without calling"], "pastStudies": ["PRJ-01"]
+    },
+    {
+      "id": "P-003", "name": "Marcus Chen", "email": "mchen@example.com", "phone": "512-555-0103",
+      "age": 45, "gender": "Male", "ethnicity": "Asian", "city": "Austin", "state": "TX", "salary": 110000,
+      "carBrand": "BMW", "hasPets": false, "nicotineUser": false, "isSpanishSpeaker": false,
+      "isFrequentNoShow": false, "notes": ["Very detailed feedback"], "pastStudies": ["PRJ-01", "PRJ-04"]
+    },
+    {
+      "id": "P-004", "name": "Elena Vasquez", "email": "evasquez@example.com", "phone": "512-555-0104",
+      "age": 29, "gender": "Female", "ethnicity": "Hispanic", "city": "Pflugerville", "state": "TX", "salary": 72000,
+      "carBrand": "Honda", "hasPets": true, "nicotineUser": false, "isSpanishSpeaker": true,
+      "isFrequentNoShow": false, "notes": ["Interested in pet-related studies"], "pastStudies": ["PRJ-03"]
+    },
+    {
+      "id": "P-005", "name": "David Miller", "email": "dmiller@example.com", "phone": "512-555-0105",
+      "age": 52, "gender": "Male", "ethnicity": "Caucasian", "city": "Bee Cave", "state": "TX", "salary": 145000,
+      "carBrand": "Mercedes", "hasPets": false, "nicotineUser": true, "isSpanishSpeaker": false,
+      "isFrequentNoShow": false, "notes": ["High-income tech executive profile"], "pastStudies": ["PRJ-02"]
+    },
+    {
+      "id": "P-006", "name": "Aisha Johnson", "email": "ajohnson@example.com", "phone": "512-555-0106",
+      "age": 31, "gender": "Female", "ethnicity": "African American", "city": "Austin", "state": "TX", "salary": 58000,
+      "carBrand": "Ford", "hasPets": true, "nicotineUser": false, "isSpanishSpeaker": false,
+      "isFrequentNoShow": false, "notes": ["Very reliable, participates often"], "pastStudies": ["PRJ-01", "PRJ-03"]
+    },
+    {
+      "id": "P-007", "name": "Kevin Park", "email": "kpark@example.com", "phone": "512-555-0107",
+      "age": 24, "gender": "Male", "ethnicity": "Asian", "city": "Cedar Park", "state": "TX", "salary": 45000,
+      "carBrand": "Subaru", "hasPets": true, "nicotineUser": false, "isSpanishSpeaker": false,
+      "isFrequentNoShow": true, "notes": ["Late to the only study he attended"], "pastStudies": ["PRJ-04"]
+    },
+    {
+      "id": "P-008", "name": "Linda Thompson", "email": "lthompson@example.com", "phone": "512-555-0108",
+      "age": 60, "gender": "Female", "ethnicity": "Caucasian", "city": "Austin", "state": "TX", "salary": 95000,
+      "carBrand": "Lexus", "hasPets": false, "nicotineUser": false, "isSpanishSpeaker": false,
+      "isFrequentNoShow": false, "notes": ["Retired, has high availability"], "pastStudies": []
+    },
+    {
+      "id": "P-009", "name": "Robert Smith", "email": "rsmith@example.com", "phone": "512-555-0109",
+      "age": 38, "gender": "Male", "ethnicity": "Caucasian", "city": "Kyle", "state": "TX", "salary": 67000,
+      "carBrand": "Chevrolet", "hasPets": true, "nicotineUser": true, "isSpanishSpeaker": false,
+      "isFrequentNoShow": false, "notes": ["Outdoor enthusiast, has two dogs"], "pastStudies": ["PRJ-03"]
+    },
+    {
+      "id": "P-010", "name": "Sofia Gomez", "email": "sgomez@example.com", "phone": "512-555-0110",
+      "age": 22, "gender": "Female", "ethnicity": "Hispanic", "city": "Austin", "state": "TX", "salary": 32000,
+      "carBrand": "Hyundai", "hasPets": false, "nicotineUser": false, "isSpanishSpeaker": true,
+      "isFrequentNoShow": false, "notes": ["University student profile"], "pastStudies": []
+    },
+    {
+      "id": "P-011", "name": "James Wilson", "email": "jwilson@example.com", "phone": "512-555-0111",
+      "age": 41, "gender": "Male", "ethnicity": "Caucasian", "city": "Leander", "state": "TX", "salary": 105000,
+      "carBrand": "Rivian", "hasPets": true, "nicotineUser": false, "isSpanishSpeaker": false,
+      "isFrequentNoShow": false, "notes": ["Interested in eco-friendly tech"], "pastStudies": ["PRJ-02"]
+    },
+    {
+      "id": "P-012", "name": "Michelle O'Neal", "email": "moneal@example.com", "phone": "512-555-0112",
+      "age": 35, "gender": "Female", "ethnicity": "African American", "city": "Austin", "state": "TX", "salary": 82000,
+      "carBrand": "Audi", "hasPets": false, "nicotineUser": false, "isSpanishSpeaker": false,
+      "isFrequentNoShow": false, "notes": ["Excellent articulate speaker"], "pastStudies": ["PRJ-04"]
+    },
+    {
+      "id": "P-013", "name": "Brian Ho", "email": "bho@example.com", "phone": "512-555-0113",
+      "age": 27, "gender": "Male", "ethnicity": "Asian", "city": "Austin", "state": "TX", "salary": 75000,
+      "carBrand": "Mazda", "hasPets": false, "nicotineUser": true, "isSpanishSpeaker": false,
+      "isFrequentNoShow": false, "notes": ["Works remotely, flexible schedule"], "pastStudies": ["PRJ-01"]
+    },
+    {
+      "id": "P-014", "name": "Rachel Green", "email": "rgreen@example.com", "phone": "512-555-0114",
+      "age": 30, "gender": "Female", "ethnicity": "Caucasian", "city": "Dripping Springs", "state": "TX", "salary": 55000,
+      "carBrand": "Jeep", "hasPets": true, "nicotineUser": false, "isSpanishSpeaker": false,
+      "isFrequentNoShow": false, "notes": ["Horse owner, very active outdoors"], "pastStudies": ["PRJ-03"]
+    },
+    {
+      "id": "P-015", "name": "Oscar Mendez", "email": "omendez@example.com", "phone": "512-555-0115",
+      "age": 48, "gender": "Male", "ethnicity": "Hispanic", "city": "San Marcos", "state": "TX", "salary": 92000,
+      "carBrand": "GMC", "hasPets": true, "nicotineUser": false, "isSpanishSpeaker": true,
+      "isFrequentNoShow": false, "notes": ["Spanish language preference"], "pastStudies": ["PRJ-04"]
+    },
+    {
+      "id": "P-016", "name": "Emily White", "email": "ewhite@example.com", "phone": "512-555-0116",
+      "age": 26, "gender": "Female", "ethnicity": "Caucasian", "city": "Austin", "state": "TX", "salary": 48000,
+      "carBrand": "Kia", "hasPets": false, "nicotineUser": false, "isSpanishSpeaker": false,
+      "isFrequentNoShow": true, "notes": ["Cancelled 1 hour before study twice"], "pastStudies": []
+    },
+    {
+      "id": "P-017", "name": "Thomas Wright", "email": "twright@example.com", "phone": "512-555-0117",
+      "age": 55, "gender": "Male", "ethnicity": "Caucasian", "city": "Round Rock", "state": "TX", "salary": 120000,
+      "carBrand": "Ford", "hasPets": true, "nicotineUser": false, "isSpanishSpeaker": false,
+      "isFrequentNoShow": false, "notes": ["Truck owner, interested in logistics"], "pastStudies": ["PRJ-02"]
+    },
+    {
+      "id": "P-018", "name": "Chloe Adams", "email": "cadams@example.com", "phone": "512-555-0118",
+      "age": 32, "gender": "Female", "ethnicity": "Caucasian", "city": "Austin", "state": "TX", "salary": 71000,
+      "carBrand": "Volvo", "hasPets": true, "nicotineUser": false, "isSpanishSpeaker": false,
+      "isFrequentNoShow": false, "notes": ["New mother, interested in infant products"], "pastStudies": []
+    },
+    {
+      "id": "P-019", "name": "Victor Nguyen", "email": "vnguyen@example.com", "phone": "512-555-0119",
+      "age": 39, "gender": "Male", "ethnicity": "Asian", "city": "Pflugerville", "state": "TX", "salary": 88000,
+      "carBrand": "Nissan", "hasPets": false, "nicotineUser": false, "isSpanishSpeaker": false,
+      "isFrequentNoShow": false, "notes": ["Software engineer, very analytical"], "pastStudies": ["PRJ-01", "PRJ-04"]
+    },
+    {
+      "id": "P-020", "name": "Isabella Flores", "email": "iflores@example.com", "phone": "512-555-0120",
+      "age": 43, "gender": "Female", "ethnicity": "Hispanic", "city": "Austin", "state": "TX", "salary": 102000,
+      "carBrand": "Tesla", "hasPets": true, "nicotineUser": false, "isSpanishSpeaker": true,
+      "isFrequentNoShow": false, "notes": ["Active in local community groups"], "pastStudies": ["PRJ-02", "PRJ-03"]
+    }
+  ]
+}
